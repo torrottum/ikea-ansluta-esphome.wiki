@@ -1,5 +1,3 @@
-Welcome to the ikea-ansluta-esphome wiki!
-
 ## Installation
 1. [Create your ESPHome project](https://esphome.io/guides/getting_started_command_line.html#creating-a-project)
 1. Download the [latest release](https://github.com/torrottum/ikea-ansluta-esphome/releases)
