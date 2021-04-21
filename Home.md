@@ -77,6 +77,3 @@ You can then use the event to create an automation in HA:
         entity_id: light.my_light
   mode: restart
 ```
-
-## Upgrade guides
-- [Upgrading from 0.1.x to 1.0.0](https://github.com/torrottum/ikea-ansluta-esphome/wiki/Upgrading-from-0.1.x-to-1.0.0)
